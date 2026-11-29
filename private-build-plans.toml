@@ -1,0 +1,58 @@
+# Custom Iosevka families with the SS07 ("Monaco style") letterforms that upstream
+# does not ship prebuilt. Upstream only releases SS07 as Iosevka SS07, Iosevka Term SS07
+# and Iosevka Fixed SS07; these four fill in the rest of the release "quick picker".
+#
+# All of them inherit the ss07 variant set unchanged (so the SS07 "a" etc. stay),
+# Normal width only (same as what the Nerd Fonts pipeline keeps), default 9 weights
+# and upright/italic/oblique slopes.
+
+[buildPlans.IosevkaSS07Slab]
+family = "Iosevka SS07 Slab"
+serifs = "slab"
+noCvSs = true
+exportGlyphNames = true
+[buildPlans.IosevkaSS07Slab.variants]
+inherits = "ss07"
+[buildPlans.IosevkaSS07Slab.widths.Normal]
+shape = 500
+menu = 5
+css = "normal"
+
+[buildPlans.IosevkaTermSS07Slab]
+family = "Iosevka Term SS07 Slab"
+serifs = "slab"
+spacing = "term"
+noCvSs = true
+exportGlyphNames = true
+[buildPlans.IosevkaTermSS07Slab.variants]
+inherits = "ss07"
+[buildPlans.IosevkaTermSS07Slab.widths.Normal]
+shape = 500
+menu = 5
+css = "normal"
+
+# Quasi-proportional (proportional-looking text face for UI and prose)
+[buildPlans.IosevkaSS07Aile]
+family = "Iosevka SS07 Aile"
+spacing = "quasi-proportional"
+noCvSs = true
+exportGlyphNames = true
+[buildPlans.IosevkaSS07Aile.variants]
+inherits = "ss07"
+[buildPlans.IosevkaSS07Aile.widths.Normal]
+shape = 600
+menu = 5
+css = "normal"
+
+[buildPlans.IosevkaSS07Etoile]
+family = "Iosevka SS07 Etoile"
+spacing = "quasi-proportional"
+serifs = "slab"
+noCvSs = true
+exportGlyphNames = true
+[buildPlans.IosevkaSS07Etoile.variants]
+inherits = "ss07"
+[buildPlans.IosevkaSS07Etoile.widths.Normal]
+shape = 600
+menu = 5
+css = "normal"
